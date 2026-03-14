@@ -189,9 +189,10 @@ C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.
 C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\Proyecto_final_BD.genruntimeconfig.cache
 C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\ref\Proyecto_final_BD.dll
 C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\bin\Debug\net10.0\Proyecto_final_BD.staticwebassets.runtime.json
-C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\compressed\bz955q0j39-{0}-6tquz3mx7e-6tquz3mx7e.gz
-C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\compressed\vuo0vzv9ie-{0}-ikihgx25pz-ikihgx25pz.gz
 C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\compressed\zzm1r88s66-{0}-rtf2tlv547-rtf2tlv547.gz
 C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\compressed\xw04m6jn9v-{0}-ll0fpxd26y-ll0fpxd26y.gz
 C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\compressed\g8dn2wkhuu-{0}-qot24qiw75-qot24qiw75.gz
 C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\compressed\281foaponj-{0}-dm0jakabve-dm0jakabve.gz
+C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\Proyecto_final_BD.sourcelink.json
+C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\compressed\vuo0vzv9ie-{0}-gpexo0kz85-gpexo0kz85.gz
+C:\Users\rumaa\source\repos\Proyecto_final_BD\Proyecto_final_BD\obj\Debug\net10.0\compressed\bz955q0j39-{0}-f2k3uhsv6h-f2k3uhsv6h.gz

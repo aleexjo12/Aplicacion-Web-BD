@@ -1,7 +1,7 @@
 let articulos = [];
 
 async function cargarArticulos() {
-    const res = await fetch('https://localhost:7086/api/articulos');
+    const res = await fetch('/api/articulos');
     articulos = await res.json();
     mostrarArticulos(articulos);
 }
@@ -28,7 +28,7 @@ function mostrarArticulos(lista) {
 }
 
 function ordenar(asc) {
-    articulos.sort((a,b) => asc ? a.nombre.localeCompare(b.nombre) : b.nombre.localeCompare(a.nombre));
+    articulos.sort((a, b) => asc ? a.nombre.localeCompare(b.nombre) : b.nombre.localeCompare(a.nombre));
     mostrarArticulos(articulos);
 }
 
@@ -37,11 +37,11 @@ document.getElementById('buscador').addEventListener('input', e => {
     mostrarArticulos(articulos.filter(a => a.nombre.toLowerCase().includes(filtro)));
 });
 
-function editar(id){ window.location.href = `editar.html?id=${id}`; }
+function editar(id) { window.location.href = `editar.html?id=${id}`; }
 
-async function borrar(id){
-    if(confirm('¿Seguro que quieres eliminar?')){
-        await fetch(`https://localhost:7086/api/articulos/${id}`, { method: 'DELETE' });
+async function borrar(id) {
+    if (confirm('¿Seguro que quieres eliminar?')) {
+        await fetch(`/api/articulos/${id}`, { method: 'DELETE' });
         cargarArticulos();
     }
 }
